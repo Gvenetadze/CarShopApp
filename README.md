@@ -122,7 +122,7 @@ com.andria.carshop/
 
 1. გახსენი პროექტი Android Studio-ში (Hedgehog ან უფრო ახალი ვერსია)
 2. დაელოდე Gradle sync-ს
-3. დააჭირე Run ▶
+3. დააჭირე Run 
 
 **Min SDK:** 24
 **Target SDK:** 37
